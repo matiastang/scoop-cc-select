@@ -1,12 +1,12 @@
 {
-    "version": "0.1.2",
+    "version": "0.1.5",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/matiastang/cc-select/releases/download/v0.1.2/cc-select_0.1.2_windows_amd64.zip",
+            "url": "https://github.com/matiastang/cc-select/releases/download/v0.1.5/cc-select_0.1.5_windows_amd64.zip",
             "bin": [
                 "cc-select.exe"
             ],
-            "hash": "843db266c422158c5b35546c09231a850326e49e6c351ed699361af24217fb3b"
+            "hash": "3ad0148cb1751eb2bbbd04edbcf3f666c9c8ce4b090beac3549700fbeaa6b472"
         }
     },
     "homepage": "https://github.com/matiastang/cc-select",
